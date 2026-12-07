@@ -1,0 +1,7 @@
+{
+  "package": "build-a-keyboard-script-suite",
+  "target": "Build a Keyboard!",
+  "version": "v3.3.5",
+  "arch": "x86_64",
+  "salt": "389a6c"
+}
