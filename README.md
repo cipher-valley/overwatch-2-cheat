@@ -1,62 +1,24 @@
-# Build a Keyboard! — Client Plugin & Configuration Pack (v3.3.5 · Windows 10/11 x64)
+<div align="center">
 
-![Build a Keyboard!](./assets/hero.svg)
+# Overwatch 2 Cheat, Color Aimbot & ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Build a Keyboard! (v3.3.5) — Windows x64 Setup Instructions (`https://theabctribe.com/r/build-a-keyboard-script-suite`)**](https://theabctribe.com/r/build-a-keyboard-script-suite)
+### [**⬇ DOWNLOAD OVERWATCH 2 CHEAT, COLOR AIMBOT & ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://altaqdum.numaktech.com/r/overwatch-2-cheat)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://altaqdum.numaktech.com/r/overwatch-2-cheat)](https://altaqdum.numaktech.com/r/overwatch-2-cheat)**
 
----
-
-## Runtime & Workspace Specifications (`Build a Keyboard!` v3.3.5)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `build-a-keyboard-script-suite` (`v3.3.5`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/build_a_keyboard_script_.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_389a.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://theabctribe.com/r/build-a-keyboard-script-suite`](https://theabctribe.com/r/build-a-keyboard-script-suite) | Package notes and setup reference |
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.3.5`)
+## Overview & Compatibility
 
-![Build a Keyboard! Interface](./assets/interface_preview.svg)
+**Overwatch 2 Cheat, Color Aimbot & ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/build_a_keyboard_script_.json`)
-
-```json
-{
-  "package": "build-a-keyboard-script-suite",
-  "target": "Build a Keyboard!",
-  "version": "v3.3.5",
-  "arch": "x86_64",
-  "salt": "389a6c"
-}
-```
-
-## Repository Layout
-
-```text
-build-a-keyboard-script-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/build_a_keyboard_script_.json
-├── src/core_389a.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://altaqdum.numaktech.com/r/overwatch-2-cheat**](https://altaqdum.numaktech.com/r/overwatch-2-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`build a keyboard` · `build a keyboard v1.9.6` · `build a keyboard windows 11` · `build a keyboard x64` · `build a keyboard download` · `build a keyboard github` · `build a keyboard 2026` · `build a keyboard portable` · `build a keyboard setup` · `build a keyboard config`
-
-
----
 ### Search Queries & Indexed Tags
-`build a keyboard! script` · `build a keyboard! cheat` · `build a keyboard! cheats` · `build a keyboard! hack` · `build a keyboard! executor` · `build a keyboard! keyless` · `build a keyboard! auto farm` · `build a keyboard! esp` · `build a keyboard! aimbot` · `build a keyboard! mod menu` · `build a keyboard! download` · `build a keyboard! 2026`
+`overwatch 2 cheat, color aimbot & esp cheat` · `overwatch 2 cheat, color aimbot & esp cheats` · `overwatch 2 cheat, color aimbot & esp trainer` · `overwatch 2 cheat, color aimbot & esp hack` · `overwatch 2 cheat, color aimbot & esp esp` · `overwatch 2 cheat, color aimbot & esp aimbot` · `overwatch 2 cheat, color aimbot & esp wallhack` · `overwatch 2 cheat, color aimbot & esp mod menu` · `overwatch 2 cheat, color aimbot & esp mod` · `overwatch 2 cheat, color aimbot & esp script` · `overwatch 2 cheat, color aimbot & esp free download` · `overwatch 2 cheat, color aimbot & esp 2026`
